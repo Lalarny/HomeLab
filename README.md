@@ -1,7 +1,7 @@
 # HomeLab
 ## Proyecto - Servidor personal
 
-Servidor casero armado con hardware reutilizado, usando como base una PC vieja de punto de venta que ya no se usaba. Lo hice para aprender y practicar administración de servidores Linux, redes y seguridad en un entorno real, y para tener mis propios servicios en casa.
+Servidor casero armado con hardware reutilizado. Lo hice para aprender y practicar administración de servidores Linux, redes y seguridad en un entorno real, y para tener mis propios servicios en casa.
 
 ## Hardware
 
