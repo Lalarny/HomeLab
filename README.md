@@ -11,13 +11,13 @@ Servidor casero armado con hardware reutilizado, usando como base una PC vieja d
 - **Tarjeta de video:** NVIDIA GTX 1050 Ti
 - **Almacenamiento:** disco de 240 GB para el sistema + disco de 2 TB para datos
 - **Fuente de poder:** Game Factor 400 W
-![Servidor por dentro](servidor.png)
+<img src="servidor.png" alt="Servidor por dentro" width="400">
 
 ## Software
 
 - **Sistema operativo:** Debian 13 (Trixie), sin entorno gráfico (solo terminal)
 - **Administración:** remota por SSH desde una laptop con Linux y desde una PC con Windows
-![fastfetch del servidor](fastfetch.png)
+<img src="fastfetch.png" alt="fastfetch del server" width="400">
 
 ## Lo que he hecho
 
